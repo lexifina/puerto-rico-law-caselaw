@@ -1,0 +1,11 @@
+{
+  "path": "united-states/puerto-rico/supreme-court/caselaw",
+  "name": "Case law: Puerto Rico: jurisprudencia del Tribunal Supremo",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "us/puerto-rico/supreme-court",
+  "coverage": "6,106 decisions, one file and one commit each, dated the day decided",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE. Overlaps united-states/puerto-rico/caselaw (the Caselaw Access Project's reporters) for 1998-2018; this record is the Poder Judicial's own text."
+}
